@@ -10,7 +10,7 @@ on:
 
 jobs:
   matrix:
-    if: github.repository == 'KallistiOS/kos-ports'
+    if: github.repository == 'QuzarDC/kos-ports'
     runs-on: ubuntu-latest
     outputs:
       matrix: ${{ steps.setup-matrix.outputs.matrix }}
@@ -25,7 +25,7 @@ jobs:
 
   build:
     needs: matrix
-    if: github.repository == 'KallistiOS/kos-ports'
+    if: github.repository == 'QuzarDC/kos-ports'
     runs-on: ubuntu-latest
     container:
       image: docker://pcercuei/dreamcast-toolchain:stable
